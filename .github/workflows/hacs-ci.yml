@@ -55,7 +55,7 @@ jobs:
         with:
           persist-credentials: false
       - name: hassfest
-        uses: home-assistant/actions/hassfest@86d4564712fa02543c808e3a693dd04f9d3f8361 # master 2026-10-30 (no release tags)
+        uses: home-assistant/actions/hassfest@9e9565e68f5a70d874202871f4c4064d23814235 # master 2026-10-30 (no release tags)
       - name: Record result
         id: done
         run: echo "result=success" >> "$GITHUB_OUTPUT"
@@ -116,7 +116,7 @@ jobs:
 
       - name: osv-scanner
         if: steps.lockfiles.outputs.found == 'true'
-        uses: google/osv-scanner-action/osv-scanner-action@b1d267aea5211fa648d9d442fa64b90dbdcbdd36 # v2.7.0
+        uses: google/osv-scanner-action/osv-scanner-action@32d3cd482bdadfb38b186c0ad1b031902d55d932 # v2.7.1
         with:
           scan-args: |
             --recursive
